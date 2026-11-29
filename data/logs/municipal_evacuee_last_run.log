@@ -4,7 +4,7 @@ INFO Uki source stability check: attempt=1/10: valid candidate waiting for secon
 No source change: 八代市 observed=2026-11-27T06:00+09:00 hash=146589bd7f7b
 No source change: 宇城市 observed=2026-11-26T22:00+09:00 hash=4e5e313bdd36
 {
-  "retrieved_at_jst": "2026-11-28T13:43:08+09:00",
+  "retrieved_at_jst": "2026-11-29T12:42:31+09:00",
   "status": "success",
   "source_changed": false,
   "changed_sources": [],
@@ -135,7 +135,8 @@ No source change: 宇城市 observed=2026-11-26T22:00+09:00 hash=4e5e313bdd36
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "wide_fixed_columns": [
     "shelter_id",
