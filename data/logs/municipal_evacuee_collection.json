@@ -1,31 +1,8 @@
 {
-  "retrieved_at_jst": "2026-12-03T20:55:07+09:00",
+  "retrieved_at_jst": "2026-12-04T07:05:25+09:00",
   "status": "success",
-  "source_changed": true,
-  "changed_sources": [
-    {
-      "municipality": "八代市",
-      "source_observed_at_jst": "2026-12-03T06:00+09:00",
-      "record_count": 10,
-      "matched_count": 10,
-      "issue_count": 0,
-      "published_total": 470,
-      "calculated_total": 470,
-      "revision": 1,
-      "normalized_sha256": "b1ab6b7bedbe195f5bbfbcb809f7ba9cfd104a56cbdade74b60c5c20058fc629"
-    },
-    {
-      "municipality": "宇城市",
-      "source_observed_at_jst": "2026-12-02T22:00+09:00",
-      "record_count": 2,
-      "matched_count": 2,
-      "issue_count": 0,
-      "published_total": 123,
-      "calculated_total": 123,
-      "revision": 1,
-      "normalized_sha256": "be1326d58edaf2d0d133df1204b88adc3ae097ec30d8ddb38801d3f4fd3c463f"
-    }
-  ],
+  "source_changed": false,
+  "changed_sources": [],
   "observation_row_count": 3959,
   "matched_observation_row_count": 3959,
   "unmatched_or_ambiguous_row_count": 0,
@@ -158,7 +135,8 @@
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
   "wide_fixed_columns": [
     "shelter_id",
