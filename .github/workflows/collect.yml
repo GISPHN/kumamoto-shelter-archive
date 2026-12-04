@@ -254,7 +254,28 @@ jobs:
             git commit -m "Record failed shelter collection diagnostics"
           fi
           git pull --rebase --autostash origin main
-          git push
+
+          # GitHub can occasionally reject an otherwise valid push with the
+          # transient server-side error "fatal error in commit_refs_rules".
+          # Retry the push and rebase again between attempts so scheduled data
+          # collection does not fail because of a temporary GitHub condition or
+          # a concurrent writer advancing main.
+          for attempt in 1 2 3 4 5; do
+            if git push; then
+              echo "Push succeeded on attempt $attempt."
+              break
+            fi
+
+            if [ "$attempt" -eq 5 ]; then
+              echo "Push failed after $attempt attempts."
+              exit 1
+            fi
+
+            delay=$((2 ** attempt))
+            echo "Push attempt $attempt failed; retrying in ${delay}s."
+            sleep "$delay"
+            git pull --rebase --autostash origin main
+          done
 
       - name: Upload diagnostics on failure
         if: steps.collector.outputs.exit_code != '0'
