@@ -1,31 +1,8 @@
 {
-  "retrieved_at_jst": "2026-12-04T20:31:27+09:00",
+  "retrieved_at_jst": "2026-12-04T20:36:11+09:00",
   "status": "success",
-  "source_changed": true,
-  "changed_sources": [
-    {
-      "municipality": "八代市",
-      "source_observed_at_jst": "2026-12-04T06:00+09:00",
-      "record_count": 10,
-      "matched_count": 10,
-      "issue_count": 0,
-      "published_total": 463,
-      "calculated_total": 463,
-      "revision": 1,
-      "normalized_sha256": "0da9ba192b9063da38fecc2bc8c4e2f48813c8994d7861153d480be74152a2ff"
-    },
-    {
-      "municipality": "宇城市",
-      "source_observed_at_jst": "2026-12-03T22:00+09:00",
-      "record_count": 2,
-      "matched_count": 2,
-      "issue_count": 0,
-      "published_total": 122,
-      "calculated_total": 122,
-      "revision": 1,
-      "normalized_sha256": "2b1d54c5e523a919400c32e8fef0c499ef472e2fb67fe5b78b0510a61c4a35b6"
-    }
-  ],
+  "source_changed": false,
+  "changed_sources": [],
   "observation_row_count": 3971,
   "matched_observation_row_count": 3971,
   "unmatched_or_ambiguous_row_count": 0,
