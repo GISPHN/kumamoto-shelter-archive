@@ -1,5 +1,5 @@
 === Environment ===
-2026-12-04T23:48:26+00:00
+2026-12-05T22:15:44+00:00
 Python 3.12.16
 === Install Python dependencies ===
 Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (26.3)
@@ -26,7 +26,7 @@ Collecting soupsieve>=1.6.1 (from beautifulsoup4<5,>=4.12->-r requirements.txt (
 Collecting typing-extensions>=4.0.0 (from beautifulsoup4<5,>=4.12->-r requirements.txt (line 3))
   Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
 Downloading playwright-1.65.3-py3-none-manylinux1_x86_64.whl (54.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54.4/54.4 MB 120.2 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54.4/54.4 MB 127.8 MB/s  0:00:00
 Using cached pytest-8.4.2-py3-none-any.whl (365 kB)
 Using cached beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
 Using cached pymupdf-1.28.2-cp310-abi3-manylinux_2_28_x86_64.whl (25.8 MB)
@@ -49,15 +49,15 @@ Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
 Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
 Get:5 http://azure.archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
 Get:7 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [199 kB]
-Get:8 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [184 kB]
-Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [939 kB]
-Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [209 kB]
-Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [438 kB]
-Get:12 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [142 kB]
-Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64v3 Packages [662 kB]
-Get:14 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [136 kB]
-Get:15 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64v3 Packages [29.7 kB]
-Get:16 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [4468 B]
+Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [961 kB]
+Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [213 kB]
+Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [440 kB]
+Get:16 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [184 kB]
+Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [142 kB]
+Get:12 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64v3 Packages [690 kB]
+Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [142 kB]
+Get:14 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64v3 Packages [29.7 kB]
+Get:15 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [4468 B]
 Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [780 kB]
 Get:18 http://azure.archive.ubuntu.com/ubuntu resolute-security/main Translation-en [170 kB]
 Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [250 kB]
@@ -66,7 +66,7 @@ Get:21 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted amd64
 Get:22 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [134 kB]
 Get:23 http://azure.archive.ubuntu.com/ubuntu resolute-security/multiverse amd64v3 Packages [28.7 kB]
 Get:24 http://azure.archive.ubuntu.com/ubuntu resolute-security/multiverse Translation-en [4024 B]
-Fetched 5455 kB in 0s (14.1 MB/s)
+Fetched 5518 kB in 0s (12.7 MB/s)
 Reading package lists...
 Reading package lists...
 Building dependency tree...
@@ -151,7 +151,7 @@ Get:17 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-encod
 Get:18 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-utils amd64 1:7.7+7build1 [97.3 kB]
 Get:19 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-cyrillic all 1:1.0.5+nmu1build1 [384 kB]
 Get:20 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-scalable all 1:1.0.3-1.3build1 [304 kB]
-Fetched 35.1 MB in 1s (60.8 MB/s)
+Fetched 35.1 MB in 0s (78.1 MB/s)
 Selecting previously unselected package fonts-ipafont-gothic.
 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 214387 files and directories currently installed.)
 Preparing to unpack .../00-fonts-ipafont-gothic_00303-23ubuntu1_all.deb ...
@@ -299,7 +299,7 @@ Dojo shelter view rendered on attempt 1.
 Rendered extraction: mode=dom; all_selected=False; headers=['市町村', '避難所名', '開設状況', '混雑状況', '住所', 'ルート検索']; rows=17; dgrid_meta={"ariaRowCount": "", "clientHeight": 430, "renderedRowCount": 187, "rootClass": "dgrid dgrid-grid ui-widget idis-IdisGrid", "rootId": "dgrid_0", "rowIdCount": 17, "scrollHeight": 54841, "scrolled": true, "scrollerClass": "dgrid-scroller"}
 Full snapshot: reference_groups=1306, opened_web_rows=17, extra_web_rows=8, total=1314
 {
-  "snapshot_date": "2026-12-05",
+  "snapshot_date": "2026-12-06",
   "records": 1314,
   "open": 17,
   "closed_or_inactive": 1297,
@@ -310,10 +310,10 @@ Full snapshot: reference_groups=1306, opened_web_rows=17, extra_web_rows=8, tota
   "reference_ambiguous": 0,
   "reference_unmatched": 8,
   "reference_match_rate": 0.993912,
-  "matching_issues_csv": "data/matching_issues/2026/12/2026-12-05.csv",
-  "daily_csv": "data/daily/2026/12/2026-12-05.csv",
-  "changes_csv": "data/changes/2026/12/2026-12-05.csv",
-  "source_updated_at": "26/12/05 08:48時点の避難所状況の一覧です。",
+  "matching_issues_csv": "data/matching_issues/2026/12/2026-12-06.csv",
+  "daily_csv": "data/daily/2026/12/2026-12-06.csv",
+  "changes_csv": "data/changes/2026/12/2026-12-06.csv",
+  "source_updated_at": "26/12/06 07:16時点の避難所状況の一覧です。",
   "all_shelters_click_attempted": true
 }
 === Enrich capacity and complete coordinates ===
@@ -444,6 +444,7 @@ Enrichment: data/daily/2026/12/2026-12-01.csv capacity=1209/1314 coordinates=131
 Enrichment: data/daily/2026/12/2026-12-02.csv capacity=1209/1314 coordinates=1314/1314
 Enrichment: data/daily/2026/12/2026-12-04.csv capacity=1209/1314 coordinates=1314/1314
 Enrichment: data/daily/2026/12/2026-12-05.csv capacity=1209/1314 coordinates=1314/1314
+Enrichment: data/daily/2026/12/2026-12-06.csv capacity=1209/1314 coordinates=1314/1314
 Enrichment: data/changes/2026/07/2026-07-29.csv capacity=1211/1314 coordinates=1314/1314
 Enrichment: data/changes/2026/07/2026-07-30.csv capacity=345/345 coordinates=345/345
 Enrichment: data/changes/2026/07/2026-07-31.csv capacity=44/44 coordinates=44/44
@@ -571,6 +572,7 @@ Enrichment: data/changes/2026/12/2026-12-01.csv capacity=0/0 coordinates=0/0
 Enrichment: data/changes/2026/12/2026-12-02.csv capacity=1/1 coordinates=1/1
 Enrichment: data/changes/2026/12/2026-12-04.csv capacity=0/0 coordinates=0/0
 Enrichment: data/changes/2026/12/2026-12-05.csv capacity=0/0 coordinates=0/0
+Enrichment: data/changes/2026/12/2026-12-06.csv capacity=0/0 coordinates=0/0
 Enrichment: data/matching_issues/2026/07/2026-07-29.csv capacity=14/14 coordinates=14/14
 Enrichment: data/matching_issues/2026/07/2026-07-30.csv capacity=136/136 coordinates=136/136
 Enrichment: data/matching_issues/2026/07/2026-07-31.csv capacity=130/130 coordinates=130/130
@@ -698,23 +700,24 @@ Enrichment: data/matching_issues/2026/12/2026-12-01.csv capacity=8/8 coordinates
 Enrichment: data/matching_issues/2026/12/2026-12-02.csv capacity=8/8 coordinates=8/8
 Enrichment: data/matching_issues/2026/12/2026-12-04.csv capacity=8/8 coordinates=8/8
 Enrichment: data/matching_issues/2026/12/2026-12-05.csv capacity=8/8 coordinates=8/8
+Enrichment: data/matching_issues/2026/12/2026-12-06.csv capacity=8/8 coordinates=8/8
 Enrichment: data/latest.csv capacity=1209/1314 coordinates=1314/1314
 Enrichment: data/latest_open.csv capacity=17/17 coordinates=17/17
 Enrichment: data/latest_changes.csv capacity=0/0 coordinates=0/0
 Enrichment: data/latest_matching_issues.csv capacity=8/8 coordinates=8/8
 Capacity matching issues: 105 rows -> data/latest_capacity_matching_issues.csv
-Capacity master rows=2131; manual geocoding rows=138; capacity matches=162066/175573; complete coordinates=175573/175573
+Capacity master rows=2131; manual geocoding rows=138; capacity matches=163283/176895; complete coordinates=176895/176895
 === Build wide daily time-series CSVs ===
-既存履歴を保持して時系列を更新します: file=status_by_date.csv, preserved_cells=184590, refresh_date=-, new_dates=['2026-12-05']
-既存履歴を保持して時系列を更新します: file=open_status_by_date.csv, preserved_cells=184590, refresh_date=-, new_dates=['2026-12-05']
-既存履歴を保持して時系列を更新します: file=congestion_by_date.csv, preserved_cells=184590, refresh_date=-, new_dates=['2026-12-05']
-status_by_date.csvの列構成を検証しました: 固定属性=11列、日付=127列、施設=1465件
-横持ち時系列CSVを更新しました: 生成施設数=1460, status施設数=1465, 日数=127, 開始日=2026-07-29, 終了日=2026-12-05
+既存履歴を保持して時系列を更新します: file=status_by_date.csv, preserved_cells=186055, refresh_date=-, new_dates=['2026-12-06']
+既存履歴を保持して時系列を更新します: file=open_status_by_date.csv, preserved_cells=186055, refresh_date=-, new_dates=['2026-12-06']
+既存履歴を保持して時系列を更新します: file=congestion_by_date.csv, preserved_cells=186055, refresh_date=-, new_dates=['2026-12-06']
+status_by_date.csvの列構成を検証しました: 固定属性=11列、日付=128列、施設=1465件
+横持ち時系列CSVを更新しました: 生成施設数=1460, status施設数=1465, 日数=128, 開始日=2026-07-29, 終了日=2026-12-06
 === Export current opened shelters for review ===
 Exported current opened shelters: 17 rows
 === Validate capacity and coordinate coverage ===
 {
-  "validated_at_jst": "2026-12-05T08:50:49+09:00",
+  "validated_at_jst": "2026-12-06T07:18:07+09:00",
   "status": "success",
   "master": {
     "row_count": 2131,
@@ -784,16 +787,16 @@ Exported current opened shelters: 17 rows
   "status_by_date": {
     "row_count": 1465,
     "fixed_column_count": 11,
-    "date_column_count": 127,
+    "date_column_count": 128,
     "first_date": "2026-07-29",
-    "last_date": "2026-12-05",
+    "last_date": "2026-12-06",
     "complete_unified_coordinate_count": 1465,
     "fixed_attribute_mismatch_count": 0,
     "invalid_status_value_count": 0
   }
 }
 {
-  "validated_at_jst": "2026-12-05T08:50:55+09:00",
+  "validated_at_jst": "2026-12-06T07:18:14+09:00",
   "status": "success",
   "coordinate_priority": [
     "gsi_reference",
@@ -817,13 +820,13 @@ Exported current opened shelters: 17 rows
     "manual_unique_ids_selected_count": 138,
     "manual_ids_not_selected_where_required_count": 0,
     "manual_ids_not_selected_where_required": [],
-    "manual_selection_occurrence_count": 5736
+    "manual_selection_occurrence_count": 5747
   },
-  "validated_file_count": 390,
+  "validated_file_count": 393,
   "total_coordinate_source_counts": {
-    "gsi_reference": 210909,
-    "kumamoto_portal": 1433,
-    "manual_geocoding": 5736
+    "gsi_reference": 212215,
+    "kumamoto_portal": 1435,
+    "manual_geocoding": 5747
   },
   "total_error_count": 0,
   "files": [
@@ -2730,6 +2733,21 @@ Exported current opened shelters: 17 rows
       "error_examples": []
     },
     {
+      "file": "data/daily/2026/12/2026-12-06.csv",
+      "validation_mode": "detailed_provenance",
+      "row_count": 1314,
+      "shelter_row_count": 1314,
+      "complete_coordinate_count": 1314,
+      "manual_selection_count": 6,
+      "error_count": 0,
+      "coordinate_source_counts": {
+        "gsi_reference": 1306,
+        "kumamoto_portal": 2,
+        "manual_geocoding": 6
+      },
+      "error_examples": []
+    },
+    {
       "file": "data/changes/2026/07/2026-07-29.csv",
       "validation_mode": "detailed_provenance",
       "row_count": 1314,
@@ -4355,6 +4373,17 @@ Exported current opened shelters: 17 rows
     },
     {
       "file": "data/changes/2026/12/2026-12-05.csv",
+      "validation_mode": "detailed_provenance",
+      "row_count": 0,
+      "shelter_row_count": 0,
+      "complete_coordinate_count": 0,
+      "manual_selection_count": 0,
+      "error_count": 0,
+      "coordinate_source_counts": {},
+      "error_examples": []
+    },
+    {
+      "file": "data/changes/2026/12/2026-12-06.csv",
       "validation_mode": "detailed_provenance",
       "row_count": 0,
       "shelter_row_count": 0,
@@ -6140,6 +6169,20 @@ Exported current opened shelters: 17 rows
       "error_examples": []
     },
     {
+      "file": "data/matching_issues/2026/12/2026-12-06.csv",
+      "validation_mode": "detailed_provenance",
+      "row_count": 8,
+      "shelter_row_count": 8,
+      "complete_coordinate_count": 8,
+      "manual_selection_count": 6,
+      "error_count": 0,
+      "coordinate_source_counts": {
+        "kumamoto_portal": 2,
+        "manual_geocoding": 6
+      },
+      "error_examples": []
+    },
+    {
       "file": "data/latest.csv",
       "validation_mode": "detailed_provenance",
       "row_count": 1314,
@@ -6210,15 +6253,15 @@ Exported current opened shelters: 17 rows
     {
       "file": "data/all_snapshots.csv",
       "validation_mode": "detailed_provenance",
-      "row_count": 39470,
-      "shelter_row_count": 39470,
-      "complete_coordinate_count": 39470,
-      "manual_selection_count": 197,
+      "row_count": 39467,
+      "shelter_row_count": 39467,
+      "complete_coordinate_count": 39467,
+      "manual_selection_count": 196,
       "error_count": 0,
       "coordinate_source_counts": {
         "gsi_reference": 39180,
-        "kumamoto_portal": 93,
-        "manual_geocoding": 197
+        "kumamoto_portal": 91,
+        "manual_geocoding": 196
       },
       "error_examples": []
     },
