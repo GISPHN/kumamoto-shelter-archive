@@ -1,5 +1,5 @@
 {
-  "validated_at_jst": "2026-12-06T07:19:37+09:00",
+  "validated_at_jst": "2026-12-07T07:23:22+09:00",
   "status": "success",
   "master": {
     "row_count": 2131,
@@ -16,60 +16,63 @@
     "metadata_record_count": 2131
   },
   "latest": {
-    "row_count": 1314,
+    "row_count": 1316,
     "capacity_match_status_counts": {
       "ambiguous": 8,
-      "matched": 1209,
+      "matched": 1211,
       "unmatched": 97
-    },
-    "capacity_match_method_counts": {
-      "coordinate_name_address_75m": 9,
-      "coordinate_near_tie": 8,
-      "coordinate_with_name_20m": 9,
-      "exact_municipality_address": 109,
-      "exact_municipality_name_address": 876,
-      "fuzzy_below_threshold": 6,
-      "no_candidate": 91,
-      "portal_shelter_id": 206
-    },
-    "matched_row_count": 1209,
-    "matched_with_positive_capacity_count": 992,
-    "matched_with_source_coordinates_count": 1209,
-    "complete_unified_coordinate_count": 1314,
-    "unknown_master_id_count": 0,
-    "capacity_mismatch_count": 0
-  },
-  "open_status_by_date": {
-    "row_count": 1465,
-    "capacity_match_status_counts": {
-      "ambiguous": 8,
-      "matched": 1363,
-      "unmatched": 94
     },
     "capacity_match_method_counts": {
       "coordinate_name_address_75m": 10,
       "coordinate_near_tie": 8,
-      "coordinate_with_name_20m": 14,
+      "coordinate_with_name_20m": 10,
+      "exact_municipality_address": 109,
+      "exact_municipality_name_address": 882,
+      "exact_name_municipality_address_different": 27,
+      "exact_name_municipality_address_similar": 173,
+      "fuzzy_below_threshold": 6,
+      "no_candidate": 91
+    },
+    "matched_row_count": 1211,
+    "matched_with_positive_capacity_count": 994,
+    "matched_with_source_coordinates_count": 1211,
+    "complete_unified_coordinate_count": 1316,
+    "unknown_master_id_count": 0,
+    "capacity_mismatch_count": 0
+  },
+  "open_status_by_date": {
+    "row_count": 1466,
+    "capacity_match_status_counts": {
+      "ambiguous": 8,
+      "matched": 1364,
+      "unmatched": 94
+    },
+    "capacity_match_method_counts": {
+      "coordinate_name_address_75m": 11,
+      "coordinate_near_tie": 8,
+      "coordinate_with_name_20m": 15,
       "exact_municipality_address": 112,
-      "exact_municipality_name_address": 1020,
+      "exact_municipality_name_address": 1025,
+      "exact_name_municipality_address_different": 27,
+      "exact_name_municipality_address_similar": 173,
       "fuzzy_below_threshold": 6,
       "no_candidate": 88,
-      "portal_shelter_id": 207
+      "portal_shelter_id": 1
     },
-    "matched_row_count": 1363,
-    "matched_with_positive_capacity_count": 1119,
-    "matched_with_source_coordinates_count": 1363,
-    "complete_unified_coordinate_count": 1465,
+    "matched_row_count": 1364,
+    "matched_with_positive_capacity_count": 1120,
+    "matched_with_source_coordinates_count": 1364,
+    "complete_unified_coordinate_count": 1466,
     "unknown_master_id_count": 0,
     "capacity_mismatch_count": 0
   },
   "status_by_date": {
-    "row_count": 1465,
+    "row_count": 1466,
     "fixed_column_count": 11,
-    "date_column_count": 128,
+    "date_column_count": 129,
     "first_date": "2026-07-29",
-    "last_date": "2026-12-06",
-    "complete_unified_coordinate_count": 1465,
+    "last_date": "2026-12-07",
+    "complete_unified_coordinate_count": 1466,
     "fixed_attribute_mismatch_count": 0,
     "invalid_status_value_count": 0
   }
