@@ -23,7 +23,7 @@ def _page(observation_html: str, total: int = 114) -> bytes:
         <tr><th>No</th><th>避難所名</th><th>住所</th><th>避難者数</th></tr>
         <tr><td>1</td><td>避難所A</td><td>宇城市A</td><td>54</td></tr>
         <tr><td>2</td><td>避難所B</td><td>宇城市B</td><td>60</td></tr>
-        <tr><td>合計</td><td></td><td></td><td>{total}</td></tr>
+        <tr><td colspan="3">合計</td><td>81</td><td>{total}</td><td>2</td></tr>
       </table>
     </body></html>
     """.encode("utf-8")
