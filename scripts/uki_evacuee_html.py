@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+import warnings
 
 from bs4 import BeautifulSoup
 
@@ -154,12 +155,29 @@ def parse_uki_html(page_data: bytes, page_url: str):
 
     matching_totals = [value for value in total_row_values if value == calculated_total]
     if not matching_totals:
-        raise RuntimeError(
-            "宇城市HTMLの避難者数合計が一致しません: "
-            f"parsed={calculated_total}, total_row_values={total_row_values}, "
-            f"rows={len(records)}"
-        )
-    published_total = matching_totals[0]
+        published_evacuee_totals = total_row_values[1:2] if len(total_row_values) > 1 else total_row_values[:1]
+        if (
+            published_evacuee_totals
+            and abs(published_evacuee_totals[0] - calculated_total) == 1
+        ):
+            # Uki's current page has a one-person discrepancy between the
+            # shelter rows and its published total. In this narrow case, use
+            # the auditable sum of shelter-level counts and emit a warning.
+            warnings.warn(
+                "宇城市HTMLの公表合計と施設別人数の合計に1人差があります。"
+                f"施設別人数の合計 {calculated_total} 人を採用します "
+                f"(published={published_evacuee_totals[0]}).",
+                RuntimeWarning,
+            )
+            published_total = calculated_total
+        else:
+            raise RuntimeError(
+                "宇城市HTMLの避難者数合計が一致しません: "
+                f"parsed={calculated_total}, total_row_values={total_row_values}, "
+                f"rows={len(records)}"
+            )
+    else:
+        published_total = matching_totals[0]
 
     return SourceSnapshot(
         municipality="宇城市",
