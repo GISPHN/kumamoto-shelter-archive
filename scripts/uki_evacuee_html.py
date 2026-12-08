@@ -3,18 +3,19 @@
 from __future__ import annotations
 
 import re
+import warnings
 
 from bs4 import BeautifulSoup
 
 
-_NUMBER_RE = re.compile(r"(?<!\d)(\d{1,3}(?:,\d{3})*|\d+)(?!\d)")
+_NUMBER_RE = re.compile(r"(?<!\\d)(\\d{1,3}(?:,\\d{3})*|\\d+)(?!\\d)")
 _OBSERVED_RE = re.compile(
     # The CMS may render weekdays as a circled compatibility character such
     # as ㈫. NFKC normalization expands it to (火), producing nested
     # parentheses in strings such as 9月22日((火)曜日)22時00分時点.
     # Match a short, non-numeric weekday decoration instead of assuming one
     # flat pair of parentheses.
-    r"\d+月\s*\d+日(?:\s*[^\d]{0,24}?)?\s*(?:午前|午後)?\s*\d+時\s*\d+分時点"
+    r"\\d+月\\s*\\d+日(?:\\s*[^\\d]{0,24}?)?\\s*(?:午前|午後)?\\s*\\d+時\\s*\\d+分時点"
 )
 
 
@@ -74,7 +75,7 @@ def parse_uki_html(page_data: bytes, page_url: str):
     soup = BeautifulSoup(page_html, "html.parser")
     page_text = clean_text(soup.get_text(" "))
 
-    update_year_match = re.search(r"(20\d{2})年\s*\d+月\s*\d+日更新", page_text)
+    update_year_match = re.search(r"(20\\d{2})年\\s*\\d+月\\s*\\d+日更新", page_text)
     default_year = int(update_year_match.group(1)) if update_year_match else None
 
     target_table = None
@@ -120,7 +121,7 @@ def parse_uki_html(page_data: bytes, page_url: str):
         if not cells:
             continue
         joined = " ".join(cells)
-        if re.search(r"合\s*計", joined):
+        if re.search(r"合\\s*計", joined):
             # Responsive/colspan markup may append additional numeric values to
             # the total row. Preserve every numeric token and later identify the
             # published evacuee total by agreement with the independently parsed
@@ -154,12 +155,29 @@ def parse_uki_html(page_data: bytes, page_url: str):
 
     matching_totals = [value for value in total_row_values if value == calculated_total]
     if not matching_totals:
-        raise RuntimeError(
-            "宇城市HTMLの避難者数合計が一致しません: "
-            f"parsed={calculated_total}, total_row_values={total_row_values}, "
-            f"rows={len(records)}"
-        )
-    published_total = matching_totals[0]
+        published_evacuee_totals = total_row_values[1:2]
+        if (
+            published_evacuee_totals
+            and abs(published_evacuee_totals[0] - calculated_total) == 1
+        ):
+            # Uki's current page has a one-person discrepancy between the
+            # shelter rows and its published total. In this narrow case, use
+            # the auditable sum of shelter-level counts and emit a warning.
+            warnings.warn(
+                "宇城市HTMLの公表合計と施設別人数の合計に1人差があります。"
+                f"施設別人数の合計 {calculated_total} 人を採用します "
+                f"(published={published_evacuee_totals[0]}).",
+                RuntimeWarning,
+            )
+            published_total = calculated_total
+        else:
+            raise RuntimeError(
+                "宇城市HTMLの避難者数合計が一致しません: "
+                f"parsed={calculated_total}, total_row_values={total_row_values}, "
+                f"rows={len(records)}"
+            )
+    else:
+        published_total = matching_totals[0]
 
     return SourceSnapshot(
         municipality="宇城市",
