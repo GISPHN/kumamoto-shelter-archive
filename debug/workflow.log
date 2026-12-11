@@ -1,10 +1,20 @@
 === Environment ===
-2026-12-10T05:39:00+00:00
+2026-12-11T07:34:41+00:00
 Python 3.12.16
 === Install Python dependencies ===
 Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (26.3)
+Collecting pip
+  Downloading pip-26.3.1-py3-none-any.whl.metadata (4.6 kB)
+Downloading pip-26.3.1-py3-none-any.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 27.2 MB/s  0:00:00
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 26.3
+    Uninstalling pip-26.3:
+      Successfully uninstalled pip-26.3
+Successfully installed pip-26.3.1
 Collecting playwright<2,>=1.50 (from -r requirements.txt (line 1))
-  Downloading playwright-1.65.3-py3-none-manylinux1_x86_64.whl.metadata (3.3 kB)
+  Downloading playwright-1.66.0-py3-none-manylinux1_x86_64.whl.metadata (3.9 kB)
 Collecting pytest<9,>=8 (from -r requirements.txt (line 2))
   Using cached pytest-8.4.2-py3-none-any.whl.metadata (7.7 kB)
 Collecting beautifulsoup4<5,>=4.12 (from -r requirements.txt (line 3))
@@ -25,8 +35,8 @@ Collecting soupsieve>=1.6.1 (from beautifulsoup4<5,>=4.12->-r requirements.txt (
   Downloading soupsieve-4.1.4-py3-none-any.whl.metadata (4.4 kB)
 Collecting typing-extensions>=4.0.0 (from beautifulsoup4<5,>=4.12->-r requirements.txt (line 3))
   Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
-Downloading playwright-1.65.3-py3-none-manylinux1_x86_64.whl (54.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54.4/54.4 MB 282.2 MB/s  0:00:00
+Downloading playwright-1.66.0-py3-none-manylinux1_x86_64.whl (54.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54.5/54.5 MB 128.6 MB/s  0:00:00
 Using cached pytest-8.4.2-py3-none-any.whl (365 kB)
 Using cached beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
 Using cached pymupdf-1.28.2-cp310-abi3-manylinux_2_28_x86_64.whl (25.8 MB)
@@ -39,35 +49,35 @@ Downloading soupsieve-4.1.4-py3-none-any.whl (62 kB)
 Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
 Installing collected packages: typing-extensions, soupsieve, PyMuPDF, pygments, pluggy, packaging, iniconfig, greenlet, pytest, playwright, beautifulsoup4
 
-Successfully installed PyMuPDF-1.28.2 beautifulsoup4-4.15.0 greenlet-3.5.6 iniconfig-2.3.1 packaging-26.4 playwright-1.65.3 pluggy-1.7.0 pygments-2.21.0 pytest-8.4.2 soupsieve-4.1.4 typing-extensions-4.16.0
+Successfully installed PyMuPDF-1.28.2 beautifulsoup4-4.15.0 greenlet-3.5.6 iniconfig-2.3.1 packaging-26.4 playwright-1.66.0 pluggy-1.7.0 pygments-2.21.0 pytest-8.4.2 soupsieve-4.1.4 typing-extensions-4.16.0
 Installing dependencies...
 Switching to root user to install dependencies...
-Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
-Hit:2 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute InRelease
-Get:3 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
-Get:4 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+Hit:2 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
+Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:5 http://azure.archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
 Get:6 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease [3964 B]
-Get:5 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
-Get:7 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [988 kB]
-Get:23 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [191 kB]
-Get:8 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [219 kB]
-Get:9 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [473 kB]
-Get:10 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [159 kB]
-Get:11 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64v3 Packages [708 kB]
-Get:12 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [145 kB]
-Get:13 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64v3 Packages [18.5 kB]
-Get:14 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [2512 B]
-Get:15 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [828 kB]
-Get:16 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/main Translation-en [181 kB]
-Get:24 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main armhf Packages [1186 B]
-Get:17 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [286 kB]
-Get:18 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [102 kB]
-Get:25 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [206 kB]
-Get:19 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/restricted amd64v3 Packages [680 kB]
-Get:20 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [141 kB]
-Get:21 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/multiverse amd64v3 Packages [28.7 kB]
-Get:22 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/multiverse Translation-en [4024 B]
-Fetched 5778 kB in 0s (12.4 MB/s)
+Get:7 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [992 kB]
+Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [220 kB]
+Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [478 kB]
+Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [161 kB]
+Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64v3 Packages [708 kB]
+Get:12 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [145 kB]
+Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64v3 Packages [18.5 kB]
+Get:14 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [2512 B]
+Get:15 http://azure.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [829 kB]
+Get:16 http://azure.archive.ubuntu.com/ubuntu resolute-security/main Translation-en [181 kB]
+Get:23 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main armhf Packages [1186 B]
+Get:24 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [197 kB]
+Get:25 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [213 kB]
+Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [287 kB]
+Get:18 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [103 kB]
+Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted amd64v3 Packages [680 kB]
+Get:20 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [141 kB]
+Get:21 http://azure.archive.ubuntu.com/ubuntu resolute-security/multiverse amd64v3 Packages [28.7 kB]
+Get:22 http://azure.archive.ubuntu.com/ubuntu resolute-security/multiverse Translation-en [4024 B]
+Fetched 5806 kB in 0s (14.8 MB/s)
 Reading package lists...
 Reading package lists...
 Building dependency tree...
@@ -129,40 +139,40 @@ The following packages will be upgraded:
   libasound2-data libasound2t64 libcups2t64 libdbus-1-3 libdrm-amdgpu1
   libdrm-common libdrm-intel1 libdrm2 libgbm1 libgl1-mesa-dri libglx-mesa0
   mesa-libgallium
-17 upgraded, 10 newly installed, 0 to remove and 124 not upgraded.
+17 upgraded, 10 newly installed, 0 to remove and 148 not upgraded.
 Need to get 36.0 MB of archives.
 After this operation, 84.9 MB of additional disk space will be used.
-Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
-Get:2 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-ipafont-gothic all 00303-23ubuntu1 [3703 kB]
-Get:3 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 dbus-session-bus-common all 1.16.2-2ubuntu4.1 [49.7 kB]
-Get:4 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 dbus-daemon amd64 1.16.2-2ubuntu4.1 [120 kB]
-Get:5 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 dbus-bin amd64 1.16.2-2ubuntu4.1 [40.1 kB]
-Get:6 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 dbus-system-bus-common all 1.16.2-2ubuntu4.1 [51.1 kB]
-Get:7 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 dbus amd64 1.16.2-2ubuntu4.1 [24.2 kB]
-Get:8 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdbus-1-3 amd64 1.16.2-2ubuntu4.1 [181 kB]
-Get:9 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdrm-common all 2.4.134-3~ubuntu0.26.04.1 [8438 B]
-Get:10 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdrm2 amd64 2.4.134-3~ubuntu0.26.04.1 [41.1 kB]
-Get:11 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 dbus-broker amd64 37-5 [155 kB]
-Get:12 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 fonts-freefont-ttf all 20211204+svn4273-4build1 [5656 kB]
-Get:13 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-tlwg-loma-otf all 1:0.7.3-1build1 [106 kB]
-Get:14 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-unifont all 1:16.0.04-1build1 [3169 kB]
-Get:15 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-wqy-zenhei all 0.9.45-8build1 [7863 kB]
-Get:16 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libasound2t64 amd64 1.2.15.3-1ubuntu1.3 [418 kB]
-Get:17 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libasound2-data all 1.2.15.3-1ubuntu1.3 [19.9 kB]
-Get:18 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 libcups2t64 amd64 2.4.16-1ubuntu1.5 [272 kB]
-Get:19 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdrm-amdgpu1 amd64 2.4.134-3~ubuntu0.26.04.1 [23.6 kB]
-Get:20 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdrm-intel1 amd64 2.4.134-3~ubuntu0.26.04.1 [67.5 kB]
-Get:21 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgl1-mesa-dri amd64 26.2.4-1ubuntu1~26.04.1 [31.5 kB]
-Get:22 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libglx-mesa0 amd64 26.2.4-1ubuntu1~26.04.1 [127 kB]
-Get:23 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgbm1 amd64 26.2.4-1ubuntu1~26.04.1 [50.4 kB]
-Get:24 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 mesa-libgallium amd64 26.2.4-1ubuntu1~26.04.1 [12.4 MB]
-Get:25 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-encodings all 1:1.0.5-0ubuntu3 [576 kB]
-Get:26 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-utils amd64 1:7.7+7build1 [97.3 kB]
-Get:27 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-cyrillic all 1:1.0.5+nmu1build1 [384 kB]
-Get:28 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-scalable all 1:1.0.3-1.3build1 [304 kB]
-Fetched 36.0 MB in 0s (73.0 MB/s)
+Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+Get:2 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-ipafont-gothic all 00303-23ubuntu1 [3703 kB]
+Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 dbus-session-bus-common all 1.16.2-2ubuntu4.1 [49.7 kB]
+Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 dbus-daemon amd64 1.16.2-2ubuntu4.1 [120 kB]
+Get:5 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 dbus-bin amd64 1.16.2-2ubuntu4.1 [40.1 kB]
+Get:6 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 dbus-system-bus-common all 1.16.2-2ubuntu4.1 [51.1 kB]
+Get:7 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 dbus amd64 1.16.2-2ubuntu4.1 [24.2 kB]
+Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdbus-1-3 amd64 1.16.2-2ubuntu4.1 [181 kB]
+Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdrm-common all 2.4.134-3~ubuntu0.26.04.1 [8438 B]
+Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdrm2 amd64 2.4.134-3~ubuntu0.26.04.1 [41.1 kB]
+Get:11 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 dbus-broker amd64 37-5 [155 kB]
+Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 fonts-freefont-ttf all 20211204+svn4273-4build1 [5656 kB]
+Get:13 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-tlwg-loma-otf all 1:0.7.3-1build1 [106 kB]
+Get:14 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-unifont all 1:16.0.04-1build1 [3169 kB]
+Get:15 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-wqy-zenhei all 0.9.45-8build1 [7863 kB]
+Get:16 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libasound2t64 amd64 1.2.15.3-1ubuntu1.3 [418 kB]
+Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libasound2-data all 1.2.15.3-1ubuntu1.3 [19.9 kB]
+Get:18 http://azure.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 libcups2t64 amd64 2.4.16-1ubuntu1.6 [272 kB]
+Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdrm-amdgpu1 amd64 2.4.134-3~ubuntu0.26.04.1 [23.6 kB]
+Get:20 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdrm-intel1 amd64 2.4.134-3~ubuntu0.26.04.1 [67.5 kB]
+Get:21 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgl1-mesa-dri amd64 26.2.4-1ubuntu1~26.04.1 [31.5 kB]
+Get:22 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libglx-mesa0 amd64 26.2.4-1ubuntu1~26.04.1 [127 kB]
+Get:23 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgbm1 amd64 26.2.4-1ubuntu1~26.04.1 [50.4 kB]
+Get:24 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 mesa-libgallium amd64 26.2.4-1ubuntu1~26.04.1 [12.4 MB]
+Get:25 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-encodings all 1:1.0.5-0ubuntu3 [576 kB]
+Get:26 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-utils amd64 1:7.7+7build1 [97.3 kB]
+Get:27 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-cyrillic all 1:1.0.5+nmu1build1 [384 kB]
+Get:28 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-scalable all 1:1.0.3-1.3build1 [304 kB]
+Fetched 36.0 MB in 0s (124 MB/s)
 Selecting previously unselected package fonts-ipafont-gothic.
-(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 214064 files and directories currently installed.)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 214387 files and directories currently installed.)
 Preparing to unpack .../00-fonts-ipafont-gothic_00303-23ubuntu1_all.deb ...
 Unpacking fonts-ipafont-gothic (00303-23ubuntu1) ...
 Preparing to unpack .../01-dbus-session-bus-common_1.16.2-2ubuntu4.1_all.deb ...
@@ -200,8 +210,8 @@ Preparing to unpack .../14-libasound2t64_1.2.15.3-1ubuntu1.3_amd64v3.deb ...
 Unpacking libasound2t64:amd64 (1.2.15.3-1ubuntu1.3) over (1.2.15.3-1ubuntu1.2) ...
 Preparing to unpack .../15-libasound2-data_1.2.15.3-1ubuntu1.3_all.deb ...
 Unpacking libasound2-data (1.2.15.3-1ubuntu1.3) over (1.2.15.3-1ubuntu1.2) ...
-Preparing to unpack .../16-libcups2t64_2.4.16-1ubuntu1.5_amd64v3.deb ...
-Unpacking libcups2t64:amd64 (2.4.16-1ubuntu1.5) over (2.4.16-1ubuntu1.3) ...
+Preparing to unpack .../16-libcups2t64_2.4.16-1ubuntu1.6_amd64v3.deb ...
+Unpacking libcups2t64:amd64 (2.4.16-1ubuntu1.6) over (2.4.16-1ubuntu1.3) ...
 Preparing to unpack .../17-libdrm-amdgpu1_2.4.134-3~ubuntu0.26.04.1_amd64v3.deb ...
 Unpacking libdrm-amdgpu1:amd64 (2.4.134-3~ubuntu0.26.04.1) over (2.4.131-1) ...
 Preparing to unpack .../18-libdrm-intel1_2.4.134-3~ubuntu0.26.04.1_amd64v3.deb ...
@@ -238,7 +248,7 @@ update-alternatives: using /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf to 
 Setting up dbus-session-bus-common (1.16.2-2ubuntu4.1) ...
 Setting up dbus-system-bus-common (1.16.2-2ubuntu4.1) ...
 Setting up libdrm-common (2.4.134-3~ubuntu0.26.04.1) ...
-Setting up libcups2t64:amd64 (2.4.16-1ubuntu1.5) ...
+Setting up libcups2t64:amd64 (2.4.16-1ubuntu1.6) ...
 Setting up dbus-bin (1.16.2-2ubuntu4.1) ...
 Setting up fonts-unifont (1:16.0.04-1build1) ...
 Setting up dbus-daemon (1.16.2-2ubuntu4.1) ...
@@ -280,19 +290,19 @@ No containers need to be restarted.
 No user sessions are running outdated binaries.
 
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
-Downloading Chrome for Testing 159.0.8154.6 (playwright chromium v1255) from https://cdn.playwright.dev/builds/cft/159.0.8154.6/linux64/chrome-linux64.zip
-|                                                                                |   0% of 199.3 MiB
-|■■■■■■■■                                                                        |  10% of 199.3 MiB
-|■■■■■■■■■■■■■■■■                                                                |  20% of 199.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 199.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 199.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 199.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 199.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 199.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 199.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 199.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 199.3 MiB
-Chrome for Testing 159.0.8154.6 (playwright chromium v1255) downloaded to /home/runner/.cache/ms-playwright/chromium-1255
+Downloading Chrome for Testing 160.0.8195.19 (playwright chromium v1259) from https://cdn.playwright.dev/builds/cft/160.0.8195.19/linux64/chrome-linux64.zip
+|                                                                                |   0% of 206.2 MiB
+|■■■■■■■■                                                                        |  10% of 206.2 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 206.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 206.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 206.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 206.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 206.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 206.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 206.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 206.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 206.2 MiB
+Chrome for Testing 160.0.8195.19 (playwright chromium v1259) downloaded to /home/runner/.cache/ms-playwright/chromium-1259
 Downloading FFmpeg (playwright ffmpeg v1013) from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1013/ffmpeg-linux.zip
 |                                                                                |   0% of 2.2 MiB
 |■■■■■■■■                                                                        |  10% of 2.2 MiB
@@ -306,19 +316,19 @@ Downloading FFmpeg (playwright ffmpeg v1013) from https://cdn.playwright.dev/dba
 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.2 MiB
 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.2 MiB
 FFmpeg (playwright ffmpeg v1013) downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1013
-Downloading Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255) from https://cdn.playwright.dev/builds/cft/159.0.8154.6/linux64/chrome-headless-shell-linux64.zip
-|                                                                                |   0% of 125.7 MiB
-|■■■■■■■■                                                                        |  10% of 125.7 MiB
-|■■■■■■■■■■■■■■■■                                                                |  20% of 125.7 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 125.7 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 125.7 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 125.7 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 125.7 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 125.7 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 125.7 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 125.7 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 125.7 MiB
-Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1255
+Downloading Chrome Headless Shell 160.0.8195.19 (playwright chromium-headless-shell v1259) from https://cdn.playwright.dev/builds/cft/160.0.8195.19/linux64/chrome-headless-shell-linux64.zip
+|                                                                                |   0% of 131.1 MiB
+|■■■■■■■■                                                                        |  10% of 131.1 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 131.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 131.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 131.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 131.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 131.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 131.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 131.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 131.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 131.1 MiB
+Chrome Headless Shell 160.0.8195.19 (playwright chromium-headless-shell v1259) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1259
 === Prepare reference CSV ===
 Using reference/43000_1.csv stored in the repository.
 Validated reference CSV: 1321 rows
@@ -342,7 +352,7 @@ Dojo shelter view rendered on attempt 1.
 Rendered extraction: mode=dom; all_selected=False; headers=['市町村', '避難所名', '開設状況', '混雑状況', '住所', 'ルート検索']; rows=17; dgrid_meta={"ariaRowCount": "", "clientHeight": 430, "renderedRowCount": 187, "rootClass": "dgrid dgrid-grid ui-widget idis-IdisGrid", "rootId": "dgrid_0", "rowIdCount": 17, "scrollHeight": 54841, "scrolled": true, "scrollerClass": "dgrid-scroller"}
 Full snapshot: reference_groups=1306, opened_web_rows=17, extra_web_rows=8, total=1314
 {
-  "snapshot_date": "2026-12-10",
+  "snapshot_date": "2026-12-11",
   "records": 1314,
   "open": 17,
   "closed_or_inactive": 1297,
@@ -353,10 +363,10 @@ Full snapshot: reference_groups=1306, opened_web_rows=17, extra_web_rows=8, tota
   "reference_ambiguous": 0,
   "reference_unmatched": 8,
   "reference_match_rate": 0.993912,
-  "matching_issues_csv": "data/matching_issues/2026/12/2026-12-10.csv",
-  "daily_csv": "data/daily/2026/12/2026-12-10.csv",
-  "changes_csv": "data/changes/2026/12/2026-12-10.csv",
-  "source_updated_at": "26/12/10 14:39時点の避難所状況の一覧です。",
+  "matching_issues_csv": "data/matching_issues/2026/12/2026-12-11.csv",
+  "daily_csv": "data/daily/2026/12/2026-12-11.csv",
+  "changes_csv": "data/changes/2026/12/2026-12-11.csv",
+  "source_updated_at": "26/12/11 16:35時点の避難所状況の一覧です。",
   "all_shelters_click_attempted": true
 }
 === Enrich capacity and complete coordinates ===
@@ -492,6 +502,7 @@ Enrichment: data/daily/2026/12/2026-12-07.csv capacity=1211/1316 coordinates=131
 Enrichment: data/daily/2026/12/2026-12-08.csv capacity=1210/1315 coordinates=1315/1315
 Enrichment: data/daily/2026/12/2026-12-09.csv capacity=1209/1314 coordinates=1314/1314
 Enrichment: data/daily/2026/12/2026-12-10.csv capacity=1209/1314 coordinates=1314/1314
+Enrichment: data/daily/2026/12/2026-12-11.csv capacity=1209/1314 coordinates=1314/1314
 Enrichment: data/changes/2026/07/2026-07-29.csv capacity=1211/1314 coordinates=1314/1314
 Enrichment: data/changes/2026/07/2026-07-30.csv capacity=345/345 coordinates=345/345
 Enrichment: data/changes/2026/07/2026-07-31.csv capacity=44/44 coordinates=44/44
@@ -624,6 +635,7 @@ Enrichment: data/changes/2026/12/2026-12-07.csv capacity=14/14 coordinates=14/14
 Enrichment: data/changes/2026/12/2026-12-08.csv capacity=14/14 coordinates=14/14
 Enrichment: data/changes/2026/12/2026-12-09.csv capacity=1/1 coordinates=1/1
 Enrichment: data/changes/2026/12/2026-12-10.csv capacity=0/0 coordinates=0/0
+Enrichment: data/changes/2026/12/2026-12-11.csv capacity=0/0 coordinates=0/0
 Enrichment: data/matching_issues/2026/07/2026-07-29.csv capacity=14/14 coordinates=14/14
 Enrichment: data/matching_issues/2026/07/2026-07-30.csv capacity=136/136 coordinates=136/136
 Enrichment: data/matching_issues/2026/07/2026-07-31.csv capacity=130/130 coordinates=130/130
@@ -756,23 +768,24 @@ Enrichment: data/matching_issues/2026/12/2026-12-07.csv capacity=10/10 coordinat
 Enrichment: data/matching_issues/2026/12/2026-12-08.csv capacity=9/9 coordinates=9/9
 Enrichment: data/matching_issues/2026/12/2026-12-09.csv capacity=8/8 coordinates=8/8
 Enrichment: data/matching_issues/2026/12/2026-12-10.csv capacity=8/8 coordinates=8/8
+Enrichment: data/matching_issues/2026/12/2026-12-11.csv capacity=8/8 coordinates=8/8
 Enrichment: data/latest.csv capacity=1209/1314 coordinates=1314/1314
 Enrichment: data/latest_open.csv capacity=17/17 coordinates=17/17
 Enrichment: data/latest_changes.csv capacity=0/0 coordinates=0/0
 Enrichment: data/latest_matching_issues.csv capacity=8/8 coordinates=8/8
 Capacity matching issues: 105 rows -> data/latest_capacity_matching_issues.csv
-Capacity master rows=2131; manual geocoding rows=138; capacity matches=168186/182218; complete coordinates=182218/182218
+Capacity master rows=2131; manual geocoding rows=138; capacity matches=169403/183540; complete coordinates=183540/183540
 === Build wide daily time-series CSVs ===
-既存履歴を保持して時系列を更新します: file=status_by_date.csv, preserved_cells=192046, refresh_date=-, new_dates=['2026-12-10']
-既存履歴を保持して時系列を更新します: file=open_status_by_date.csv, preserved_cells=192046, refresh_date=-, new_dates=['2026-12-10']
-既存履歴を保持して時系列を更新します: file=congestion_by_date.csv, preserved_cells=192046, refresh_date=-, new_dates=['2026-12-10']
-status_by_date.csvの列構成を検証しました: 固定属性=11列、日付=132列、施設=1466件
-横持ち時系列CSVを更新しました: 生成施設数=1461, status施設数=1466, 日数=132, 開始日=2026-07-29, 終了日=2026-12-10
+既存履歴を保持して時系列を更新します: file=status_by_date.csv, preserved_cells=193512, refresh_date=-, new_dates=['2026-12-11']
+既存履歴を保持して時系列を更新します: file=open_status_by_date.csv, preserved_cells=193512, refresh_date=-, new_dates=['2026-12-11']
+既存履歴を保持して時系列を更新します: file=congestion_by_date.csv, preserved_cells=193512, refresh_date=-, new_dates=['2026-12-11']
+status_by_date.csvの列構成を検証しました: 固定属性=11列、日付=133列、施設=1466件
+横持ち時系列CSVを更新しました: 生成施設数=1461, status施設数=1466, 日数=133, 開始日=2026-07-29, 終了日=2026-12-11
 === Export current opened shelters for review ===
 Exported current opened shelters: 17 rows
 === Validate capacity and coordinate coverage ===
 {
-  "validated_at_jst": "2026-12-10T14:41:33+09:00",
+  "validated_at_jst": "2026-12-11T16:37:05+09:00",
   "status": "success",
   "master": {
     "row_count": 2131,
@@ -842,16 +855,16 @@ Exported current opened shelters: 17 rows
   "status_by_date": {
     "row_count": 1466,
     "fixed_column_count": 11,
-    "date_column_count": 132,
+    "date_column_count": 133,
     "first_date": "2026-07-29",
-    "last_date": "2026-12-10",
+    "last_date": "2026-12-11",
     "complete_unified_coordinate_count": 1466,
     "fixed_attribute_mismatch_count": 0,
     "invalid_status_value_count": 0
   }
 }
 {
-  "validated_at_jst": "2026-12-10T14:41:40+09:00",
+  "validated_at_jst": "2026-12-11T16:37:12+09:00",
   "status": "success",
   "coordinate_priority": [
     "gsi_reference",
@@ -875,13 +888,13 @@ Exported current opened shelters: 17 rows
     "manual_unique_ids_selected_count": 138,
     "manual_ids_not_selected_where_required_count": 0,
     "manual_ids_not_selected_where_required": [],
-    "manual_selection_occurrence_count": 5796
+    "manual_selection_occurrence_count": 5807
   },
-  "validated_file_count": 405,
+  "validated_file_count": 408,
   "total_coordinate_source_counts": {
-    "gsi_reference": 217462,
-    "kumamoto_portal": 1455,
-    "manual_geocoding": 5796
+    "gsi_reference": 218768,
+    "kumamoto_portal": 1457,
+    "manual_geocoding": 5807
   },
   "total_error_count": 0,
   "files": [
@@ -2863,6 +2876,21 @@ Exported current opened shelters: 17 rows
       "error_examples": []
     },
     {
+      "file": "data/daily/2026/12/2026-12-11.csv",
+      "validation_mode": "detailed_provenance",
+      "row_count": 1314,
+      "shelter_row_count": 1314,
+      "complete_coordinate_count": 1314,
+      "manual_selection_count": 6,
+      "error_count": 0,
+      "coordinate_source_counts": {
+        "gsi_reference": 1306,
+        "kumamoto_portal": 2,
+        "manual_geocoding": 6
+      },
+      "error_examples": []
+    },
+    {
       "file": "data/changes/2026/07/2026-07-29.csv",
       "validation_mode": "detailed_provenance",
       "row_count": 1314,
@@ -4553,6 +4581,17 @@ Exported current opened shelters: 17 rows
     },
     {
       "file": "data/changes/2026/12/2026-12-10.csv",
+      "validation_mode": "detailed_provenance",
+      "row_count": 0,
+      "shelter_row_count": 0,
+      "complete_coordinate_count": 0,
+      "manual_selection_count": 0,
+      "error_count": 0,
+      "coordinate_source_counts": {},
+      "error_examples": []
+    },
+    {
+      "file": "data/changes/2026/12/2026-12-11.csv",
       "validation_mode": "detailed_provenance",
       "row_count": 0,
       "shelter_row_count": 0,
@@ -6408,6 +6447,20 @@ Exported current opened shelters: 17 rows
       "error_examples": []
     },
     {
+      "file": "data/matching_issues/2026/12/2026-12-11.csv",
+      "validation_mode": "detailed_provenance",
+      "row_count": 8,
+      "shelter_row_count": 8,
+      "complete_coordinate_count": 8,
+      "manual_selection_count": 6,
+      "error_count": 0,
+      "coordinate_source_counts": {
+        "kumamoto_portal": 2,
+        "manual_geocoding": 6
+      },
+      "error_examples": []
+    },
+    {
       "file": "data/latest.csv",
       "validation_mode": "detailed_provenance",
       "row_count": 1314,
@@ -6478,15 +6531,15 @@ Exported current opened shelters: 17 rows
     {
       "file": "data/all_snapshots.csv",
       "validation_mode": "detailed_provenance",
-      "row_count": 39458,
-      "shelter_row_count": 39458,
-      "complete_coordinate_count": 39458,
-      "manual_selection_count": 193,
+      "row_count": 39455,
+      "shelter_row_count": 39455,
+      "complete_coordinate_count": 39455,
+      "manual_selection_count": 192,
       "error_count": 0,
       "coordinate_source_counts": {
         "gsi_reference": 39180,
-        "kumamoto_portal": 85,
-        "manual_geocoding": 193
+        "kumamoto_portal": 83,
+        "manual_geocoding": 192
       },
       "error_examples": []
     },
