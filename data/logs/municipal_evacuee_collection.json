@@ -1,5 +1,5 @@
 {
-  "retrieved_at_jst": "2026-12-12T21:18:20+09:00",
+  "retrieved_at_jst": "2026-12-13T18:59:28+09:00",
   "status": "success",
   "source_changed": false,
   "changed_sources": [],
@@ -144,7 +144,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
   "wide_fixed_columns": [
     "shelter_id",
