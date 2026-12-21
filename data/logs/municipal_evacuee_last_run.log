@@ -1,26 +1,36 @@
 warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
 Consider using the pymupdf_layout package for a greatly improved page layout analysis.
-INFO Uki source stability check: attempt=1/10: valid candidate waiting for second identical fetch observed=2026-12-19T22:00+09:00 hash=f812383428ab
-No source change: 八代市 observed=2026-12-18T06:00+09:00 hash=488a20b4a999
+INFO Uki source stability check: attempt=1/10: valid candidate waiting for second identical fetch observed=2026-12-20T22:00+09:00 hash=e461d516e9af
 {
-  "retrieved_at_jst": "2026-12-21T00:24:36+09:00",
+  "retrieved_at_jst": "2026-12-21T11:00:19+09:00",
   "status": "success",
   "source_changed": true,
   "changed_sources": [
     {
+      "municipality": "八代市",
+      "source_observed_at_jst": "2026-12-21T06:00+09:00",
+      "record_count": 9,
+      "matched_count": 9,
+      "issue_count": 0,
+      "published_total": 408,
+      "calculated_total": 408,
+      "revision": 1,
+      "normalized_sha256": "fcc4b48bdd227c5ce9b3b575da41092d5f0663860a20e7692b093e5013ee0a68"
+    },
+    {
       "municipality": "宇城市",
-      "source_observed_at_jst": "2026-12-19T22:00+09:00",
+      "source_observed_at_jst": "2026-12-20T22:00+09:00",
       "record_count": 2,
       "matched_count": 2,
       "issue_count": 0,
-      "published_total": 111,
-      "calculated_total": 111,
+      "published_total": 105,
+      "calculated_total": 105,
       "revision": 1,
-      "normalized_sha256": "f812383428ab7eb94c0c2416f9f2d82182c44eddc81ff049b95d4cd6a07a8681"
+      "normalized_sha256": "e461d516e9af7508e15e80769211e631c71da58e98cb4ea7e6c29e3d891f809f"
     }
   ],
-  "observation_row_count": 4086,
-  "matched_observation_row_count": 4086,
+  "observation_row_count": 4097,
+  "matched_observation_row_count": 4097,
   "unmatched_or_ambiguous_row_count": 0,
   "wide_row_count": 1467,
   "wide_date_columns": [
@@ -168,7 +178,8 @@ No source change: 八代市 observed=2026-12-18T06:00+09:00 hash=488a20b4a999
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
   "wide_fixed_columns": [
     "shelter_id",
