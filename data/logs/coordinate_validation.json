@@ -1,5 +1,5 @@
 {
-  "validated_at_jst": "2026-12-24T05:41:35+09:00",
+  "validated_at_jst": "2026-12-25T05:37:25+09:00",
   "status": "success",
   "coordinate_priority": [
     "gsi_reference",
@@ -23,13 +23,13 @@
     "manual_unique_ids_selected_count": 138,
     "manual_ids_not_selected_where_required_count": 0,
     "manual_ids_not_selected_where_required": [],
-    "manual_selection_occurrence_count": 5920
+    "manual_selection_occurrence_count": 5929
   },
-  "validated_file_count": 447,
+  "validated_file_count": 450,
   "total_coordinate_source_counts": {
-    "gsi_reference": 235746,
-    "kumamoto_portal": 1489,
-    "manual_geocoding": 5920
+    "gsi_reference": 237052,
+    "kumamoto_portal": 1493,
+    "manual_geocoding": 5929
   },
   "total_error_count": 0,
   "files": [
@@ -2221,6 +2221,21 @@
       "error_examples": []
     },
     {
+      "file": "data/daily/2026/12/2026-12-25.csv",
+      "validation_mode": "detailed_provenance",
+      "row_count": 1313,
+      "shelter_row_count": 1313,
+      "complete_coordinate_count": 1313,
+      "manual_selection_count": 5,
+      "error_count": 0,
+      "coordinate_source_counts": {
+        "gsi_reference": 1306,
+        "kumamoto_portal": 2,
+        "manual_geocoding": 5
+      },
+      "error_examples": []
+    },
+    {
       "file": "data/changes/2026/07/2026-07-29.csv",
       "validation_mode": "detailed_provenance",
       "row_count": 1314,
@@ -4068,6 +4083,17 @@
     },
     {
       "file": "data/changes/2026/12/2026-12-24.csv",
+      "validation_mode": "detailed_provenance",
+      "row_count": 0,
+      "shelter_row_count": 0,
+      "complete_coordinate_count": 0,
+      "manual_selection_count": 0,
+      "error_count": 0,
+      "coordinate_source_counts": {},
+      "error_examples": []
+    },
+    {
+      "file": "data/changes/2026/12/2026-12-25.csv",
       "validation_mode": "detailed_provenance",
       "row_count": 0,
       "shelter_row_count": 0,
@@ -6119,6 +6145,20 @@
       "error_examples": []
     },
     {
+      "file": "data/matching_issues/2026/12/2026-12-25.csv",
+      "validation_mode": "detailed_provenance",
+      "row_count": 7,
+      "shelter_row_count": 7,
+      "complete_coordinate_count": 7,
+      "manual_selection_count": 5,
+      "error_count": 0,
+      "coordinate_source_counts": {
+        "kumamoto_portal": 2,
+        "manual_geocoding": 5
+      },
+      "error_examples": []
+    },
+    {
       "file": "data/latest.csv",
       "validation_mode": "detailed_provenance",
       "row_count": 1313,
@@ -6189,15 +6229,15 @@
     {
       "file": "data/all_snapshots.csv",
       "validation_mode": "detailed_provenance",
-      "row_count": 39413,
-      "shelter_row_count": 39413,
-      "complete_coordinate_count": 39413,
-      "manual_selection_count": 171,
+      "row_count": 39412,
+      "shelter_row_count": 39412,
+      "complete_coordinate_count": 39412,
+      "manual_selection_count": 170,
       "error_count": 0,
       "coordinate_source_counts": {
         "gsi_reference": 39180,
         "kumamoto_portal": 62,
-        "manual_geocoding": 171
+        "manual_geocoding": 170
       },
       "error_examples": []
     },
