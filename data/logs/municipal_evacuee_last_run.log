@@ -1,34 +1,13 @@
 warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
 Consider using the pymupdf_layout package for a greatly improved page layout analysis.
 INFO Uki source stability check: attempt=1/10: valid candidate waiting for second identical fetch observed=2026-12-24T22:00+09:00 hash=4bbe1f9c62b1
+No source change: 八代市 observed=2026-12-25T06:00+09:00 hash=641981cdda34
+No source change: 宇城市 observed=2026-12-24T22:00+09:00 hash=4bbe1f9c62b1
 {
-  "retrieved_at_jst": "2026-12-25T12:02:27+09:00",
+  "retrieved_at_jst": "2026-12-25T12:15:37+09:00",
   "status": "success",
-  "source_changed": true,
-  "changed_sources": [
-    {
-      "municipality": "八代市",
-      "source_observed_at_jst": "2026-12-25T06:00+09:00",
-      "record_count": 9,
-      "matched_count": 9,
-      "issue_count": 0,
-      "published_total": 376,
-      "calculated_total": 376,
-      "revision": 1,
-      "normalized_sha256": "641981cdda34293c4bb33c63f655fc93a07275a78ef10c71b3e843c69742a343"
-    },
-    {
-      "municipality": "宇城市",
-      "source_observed_at_jst": "2026-12-24T22:00+09:00",
-      "record_count": 2,
-      "matched_count": 2,
-      "issue_count": 0,
-      "published_total": 91,
-      "calculated_total": 91,
-      "revision": 1,
-      "normalized_sha256": "4bbe1f9c62b1a75c13a074b7f1343b64ad7b193ab33f14e8ed10ce8aaeedaf08"
-    }
-  ],
+  "source_changed": false,
+  "changed_sources": [],
   "observation_row_count": 4141,
   "matched_observation_row_count": 4141,
   "unmatched_or_ambiguous_row_count": 0,
