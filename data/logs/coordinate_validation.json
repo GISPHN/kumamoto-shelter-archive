@@ -1,5 +1,5 @@
 {
-  "validated_at_jst": "2026-12-27T04:28:29+09:00",
+  "validated_at_jst": "2026-12-28T04:42:05+09:00",
   "status": "success",
   "coordinate_priority": [
     "gsi_reference",
@@ -23,13 +23,13 @@
     "manual_unique_ids_selected_count": 138,
     "manual_ids_not_selected_where_required_count": 0,
     "manual_ids_not_selected_where_required": [],
-    "manual_selection_occurrence_count": 5947
+    "manual_selection_occurrence_count": 5956
   },
-  "validated_file_count": 456,
+  "validated_file_count": 459,
   "total_coordinate_source_counts": {
-    "gsi_reference": 239664,
-    "kumamoto_portal": 1502,
-    "manual_geocoding": 5947
+    "gsi_reference": 240972,
+    "kumamoto_portal": 1506,
+    "manual_geocoding": 5956
   },
   "total_error_count": 0,
   "files": [
@@ -2266,6 +2266,21 @@
       "error_examples": []
     },
     {
+      "file": "data/daily/2026/12/2026-12-28.csv",
+      "validation_mode": "detailed_provenance",
+      "row_count": 1313,
+      "shelter_row_count": 1313,
+      "complete_coordinate_count": 1313,
+      "manual_selection_count": 5,
+      "error_count": 0,
+      "coordinate_source_counts": {
+        "gsi_reference": 1306,
+        "kumamoto_portal": 2,
+        "manual_geocoding": 5
+      },
+      "error_examples": []
+    },
+    {
       "file": "data/changes/2026/07/2026-07-29.csv",
       "validation_mode": "detailed_provenance",
       "row_count": 1314,
@@ -4155,6 +4170,19 @@
       "manual_selection_count": 0,
       "error_count": 0,
       "coordinate_source_counts": {},
+      "error_examples": []
+    },
+    {
+      "file": "data/changes/2026/12/2026-12-28.csv",
+      "validation_mode": "detailed_provenance",
+      "row_count": 2,
+      "shelter_row_count": 2,
+      "complete_coordinate_count": 2,
+      "manual_selection_count": 0,
+      "error_count": 0,
+      "coordinate_source_counts": {
+        "gsi_reference": 2
+      },
       "error_examples": []
     },
     {
@@ -6241,6 +6269,20 @@
       "error_examples": []
     },
     {
+      "file": "data/matching_issues/2026/12/2026-12-28.csv",
+      "validation_mode": "detailed_provenance",
+      "row_count": 7,
+      "shelter_row_count": 7,
+      "complete_coordinate_count": 7,
+      "manual_selection_count": 5,
+      "error_count": 0,
+      "coordinate_source_counts": {
+        "kumamoto_portal": 2,
+        "manual_geocoding": 5
+      },
+      "error_examples": []
+    },
+    {
       "file": "data/latest.csv",
       "validation_mode": "detailed_provenance",
       "row_count": 1313,
@@ -6258,13 +6300,13 @@
     {
       "file": "data/latest_open.csv",
       "validation_mode": "detailed_provenance",
-      "row_count": 16,
-      "shelter_row_count": 16,
-      "complete_coordinate_count": 16,
+      "row_count": 14,
+      "shelter_row_count": 14,
+      "complete_coordinate_count": 14,
       "manual_selection_count": 5,
       "error_count": 0,
       "coordinate_source_counts": {
-        "gsi_reference": 9,
+        "gsi_reference": 7,
         "kumamoto_portal": 2,
         "manual_geocoding": 5
       },
@@ -6273,12 +6315,14 @@
     {
       "file": "data/latest_changes.csv",
       "validation_mode": "detailed_provenance",
-      "row_count": 0,
-      "shelter_row_count": 0,
-      "complete_coordinate_count": 0,
+      "row_count": 2,
+      "shelter_row_count": 2,
+      "complete_coordinate_count": 2,
       "manual_selection_count": 0,
       "error_count": 0,
-      "coordinate_source_counts": {},
+      "coordinate_source_counts": {
+        "gsi_reference": 2
+      },
       "error_examples": []
     },
     {
@@ -6311,15 +6355,15 @@
     {
       "file": "data/all_snapshots.csv",
       "validation_mode": "detailed_provenance",
-      "row_count": 39410,
-      "shelter_row_count": 39410,
-      "complete_coordinate_count": 39410,
-      "manual_selection_count": 168,
+      "row_count": 39409,
+      "shelter_row_count": 39409,
+      "complete_coordinate_count": 39409,
+      "manual_selection_count": 167,
       "error_count": 0,
       "coordinate_source_counts": {
         "gsi_reference": 39180,
         "kumamoto_portal": 62,
-        "manual_geocoding": 168
+        "manual_geocoding": 167
       },
       "error_examples": []
     },
