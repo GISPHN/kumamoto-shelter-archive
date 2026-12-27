@@ -1,20 +1,8 @@
 {
-  "retrieved_at_jst": "2026-12-27T11:31:43+09:00",
+  "retrieved_at_jst": "2026-12-27T11:42:13+09:00",
   "status": "success",
-  "source_changed": true,
-  "changed_sources": [
-    {
-      "municipality": "宇城市",
-      "source_observed_at_jst": "2026-12-26T22:00+09:00",
-      "record_count": 1,
-      "matched_count": 1,
-      "issue_count": 0,
-      "published_total": 73,
-      "calculated_total": 73,
-      "revision": 1,
-      "normalized_sha256": "86d104e1474e16f6838bbe41f4dc032f925dd3b271dafef265b08d854585e377"
-    }
-  ],
+  "source_changed": false,
+  "changed_sources": [],
   "observation_row_count": 4143,
   "matched_observation_row_count": 4143,
   "unmatched_or_ambiguous_row_count": 0,
