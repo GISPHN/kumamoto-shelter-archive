@@ -1,10 +1,22 @@
 {
-  "retrieved_at_jst": "2026-12-27T00:50:05+09:00",
+  "retrieved_at_jst": "2026-12-27T11:31:43+09:00",
   "status": "success",
-  "source_changed": false,
-  "changed_sources": [],
-  "observation_row_count": 4142,
-  "matched_observation_row_count": 4142,
+  "source_changed": true,
+  "changed_sources": [
+    {
+      "municipality": "宇城市",
+      "source_observed_at_jst": "2026-12-26T22:00+09:00",
+      "record_count": 1,
+      "matched_count": 1,
+      "issue_count": 0,
+      "published_total": 73,
+      "calculated_total": 73,
+      "revision": 1,
+      "normalized_sha256": "86d104e1474e16f6838bbe41f4dc032f925dd3b271dafef265b08d854585e377"
+    }
+  ],
+  "observation_row_count": 4143,
+  "matched_observation_row_count": 4143,
   "unmatched_or_ambiguous_row_count": 0,
   "wide_row_count": 1467,
   "wide_date_columns": [
@@ -158,7 +170,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "wide_fixed_columns": [
     "shelter_id",
