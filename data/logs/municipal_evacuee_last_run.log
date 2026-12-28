@@ -1,15 +1,26 @@
 warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
 Consider using the pymupdf_layout package for a greatly improved page layout analysis.
-INFO Uki source stability check: attempt=1/10: valid candidate waiting for second identical fetch observed=2026-12-26T22:00+09:00 hash=86d104e1474e
+INFO Uki source stability check: attempt=1/10: valid candidate waiting for second identical fetch observed=2026-12-27T22:00+09:00 hash=86d104e1474e
 No source change: 八代市 observed=2026-12-25T06:00+09:00 hash=641981cdda34
-No source change: 宇城市 observed=2026-12-26T22:00+09:00 hash=86d104e1474e
 {
-  "retrieved_at_jst": "2026-12-27T11:42:13+09:00",
+  "retrieved_at_jst": "2026-12-28T11:50:02+09:00",
   "status": "success",
-  "source_changed": false,
-  "changed_sources": [],
-  "observation_row_count": 4143,
-  "matched_observation_row_count": 4143,
+  "source_changed": true,
+  "changed_sources": [
+    {
+      "municipality": "宇城市",
+      "source_observed_at_jst": "2026-12-27T22:00+09:00",
+      "record_count": 1,
+      "matched_count": 1,
+      "issue_count": 0,
+      "published_total": 73,
+      "calculated_total": 73,
+      "revision": 1,
+      "normalized_sha256": "86d104e1474e16f6838bbe41f4dc032f925dd3b271dafef265b08d854585e377"
+    }
+  ],
+  "observation_row_count": 4144,
+  "matched_observation_row_count": 4144,
   "unmatched_or_ambiguous_row_count": 0,
   "wide_row_count": 1467,
   "wide_date_columns": [
@@ -164,7 +175,8 @@ No source change: 宇城市 observed=2026-12-26T22:00+09:00 hash=86d104e1474e
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
   ],
   "wide_fixed_columns": [
     "shelter_id",
