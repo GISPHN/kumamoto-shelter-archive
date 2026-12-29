@@ -178,7 +178,16 @@ def parse_uki_html(page_data: bytes, page_url: str):
 
     if published_evacuees != calculated_total:
         difference = published_evacuees - calculated_total
-        if abs(difference) == 1 or (difference > 0 and same_day_closures > 0):
+        # When every other listed shelter is explicitly closed, the sole
+        # open shelter has an unambiguous count. The city can retain an older
+        # total after closures. Limit this exception to the observed two-person
+        # excess; larger or negative discrepancies still require review.
+        single_open_stale_total = (
+            len(records) == 1 and closed_rows > 0 and difference == 2
+        )
+        if (abs(difference) == 1
+                or (difference > 0 and same_day_closures > 0)
+                or single_open_stale_total):
             # The city may update a closure before updating its total row.
             # Preserve the facility-level figures, explicitly warning about
             # the discrepancy; never infer counts for closed facilities.
