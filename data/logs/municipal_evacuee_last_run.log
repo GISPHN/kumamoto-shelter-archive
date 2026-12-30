@@ -1,17 +1,26 @@
 warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
-/home/runner/work/kumamoto-shelter-archive/kumamoto-shelter-archive/scripts/uki_evacuee_html.py:194: RuntimeWarning: 宇城市HTMLの公表合計 73 人と施設別合計 71 人が不一致です（差=2人差、閉鎖行=12、当日閉鎖=0）。施設別合計を採用します。
-  warnings.warn(
 Consider using the pymupdf_layout package for a greatly improved page layout analysis.
-INFO Uki source stability check: attempt=1/10: valid candidate waiting for second identical fetch observed=2026-12-28T22:00+09:00 hash=3356309abcd3
+INFO Uki source stability check: attempt=1/10: valid candidate waiting for second identical fetch observed=2026-12-29T22:00+09:00 hash=fd230c52da98
 No source change: 八代市 observed=2026-12-28T12:00+09:00 hash=7f4a1d2d8165
-No source change: 宇城市 observed=2026-12-28T22:00+09:00 hash=3356309abcd3
 {
-  "retrieved_at_jst": "2026-12-29T16:29:19+09:00",
+  "retrieved_at_jst": "2026-12-30T12:30:00+09:00",
   "status": "success",
-  "source_changed": false,
-  "changed_sources": [],
-  "observation_row_count": 4151,
-  "matched_observation_row_count": 4151,
+  "source_changed": true,
+  "changed_sources": [
+    {
+      "municipality": "宇城市",
+      "source_observed_at_jst": "2026-12-29T22:00+09:00",
+      "record_count": 1,
+      "matched_count": 1,
+      "issue_count": 0,
+      "published_total": 68,
+      "calculated_total": 68,
+      "revision": 1,
+      "normalized_sha256": "fd230c52da98c74e50ef41463876e55c5ece78e0d1c4c49f3eae84df7fdf858e"
+    }
+  ],
+  "observation_row_count": 4152,
+  "matched_observation_row_count": 4152,
   "unmatched_or_ambiguous_row_count": 0,
   "wide_row_count": 1467,
   "wide_date_columns": [
@@ -168,7 +177,8 @@ No source change: 宇城市 observed=2026-12-28T22:00+09:00 hash=3356309abcd3
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
   "wide_fixed_columns": [
     "shelter_id",
